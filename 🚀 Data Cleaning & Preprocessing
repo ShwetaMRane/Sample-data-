@@ -1,0 +1,34 @@
+🚀 Data Cleaning & Preprocessing for Machine Learning
+
+This project showcases fundamental data preprocessing techniques used in real-world machine learning pipelines.
+
+Features
+Data loading and inspection using Pandas
+Missing value handling with SimpleImputer
+Correlation analysis
+Mean and constant value imputation
+Feature scaling using:
+MinMaxScaler
+StandardScaler
+Data quality assessment
+Skewness analysis for numerical features
+Tech Stack
+Python
+Pandas
+NumPy
+Scikit-learn
+Jupyter Notebook
+Dataset
+
+A sample customer dataset containing:
+
+Country
+Age
+Salary
+Purchased Status
+Learning Outcomes
+Data cleaning techniques
+Handling missing values
+Feature engineering fundamentals
+Data normalization and standardization
+Preparing datasets for machine learning models
